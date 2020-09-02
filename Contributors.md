@@ -6,7 +6,7 @@ This page is Honors Contributors to NotCPUCores.
 > * /u/wordplaya101 - Icon Submission
 
 * Code
-> rcmaehl (Robert Maehl) - Main Branch
+> * rcmaehl (Robert Maehl) - Main Branch
 
 * Translations
 > * 李昌华 - 1.7.0.0 Chinese Translation
