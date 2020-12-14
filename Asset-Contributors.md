@@ -1,4 +1,4 @@
-This page is Honors Contributors to NotCPUCores.
+This page is Honors Asset Contributors to NotCPUCores.
 
 * Assets
 > * /u/ImRealNow - Current Icon
