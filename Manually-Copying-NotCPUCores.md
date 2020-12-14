@@ -1,4 +1,4 @@
-**ABSOLUTELY!** To do what NotCPUCores does using the "Details" tab of Windows Task Manager:
+To do what NotCPUCores does using the "Details" tab of Windows Task Manager:
 
 1. Find all the processes of the game or application you want to ensure gets the maximum resources
 2. For each process, use "Change Priority" to change it's priority to something higher, be careful with Realtime!
