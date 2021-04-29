@@ -1,4 +1,4 @@
-If you're looking for more performance that what NotCPUCores provides try the following:
+If you're looking for more performance than what NotCPUCores provides try the following:
 
 * If you haven't in a long time, do a fresh install of Windows. 
 * Uninstall any programs you don't use, haven't used in a long time, or look into portable versions that won't automatically run with your computer
